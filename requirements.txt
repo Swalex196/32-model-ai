@@ -7,6 +7,6 @@ lightgbm
 matplotlib
 seaborn
 joblib
-brfss verilerini indirip csv dosyasına çevirip data içindeki raw klasörünün içine attığınızda dosyayı başlattığınızda herşeyi hazırlamakta
 yeni bir data ve models isimli klasor oluşturmanız gerekmekte
 
+plotly
